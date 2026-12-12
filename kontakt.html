@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kontakt stranica Vinarije Kap Nade.">
+  <title>Kontakt | Vinarija Kap Nade</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="logo.png" alt="Logo Vinarije Kap Nade"><span>Vinarija<br><strong>Kap Nade</strong></span></a>
+    <nav class="site-nav" aria-label="Glavna navigacija">
+      <a href="index.html">Početna</a>
+      <a href="o-nama.html">O nama</a>
+      <a href="vina.html">Naša vina</a>
+      <a class="current-page" href="kontakt.html" aria-current="page">Kontakt</a>
+    </nav>
+  </header>
+  <main id="sadrzaj">
+    <section class="split-section page-intro">
+      <img class="section-photo" src="Slike%20za%20sajt/kontakt.jpg" alt="Čaše vina podignute u zdravicu">
+      <div class="section-text">
+        <p class="eyebrow">Vinarija Kap Nade</p>
+        <h1>Kontakt</h1>
+        <p>Rado ćemo čuti vaše pitanje, utisak ili poruku.</p>
+      </div>
+    </section>
+    <section class="contact-section content-section">
+      <div class="contact-info">
+        <h2>Kontakt informacije</h2>
+        <p><strong>Vinarija:</strong> Kap Nade</p>
+        <p><strong>Adresa:</strong> Sremski Karlovci, Srbija</p>
+        <p><strong>Telefon:</strong> +381 64 728 35 19</p>
+        <p><strong>Email:</strong> vinarija.nade@gmail.com</p>
+        <p><strong>Radno vreme:</strong></p>
+        <p>Ponedeljak-petak: 9:00 - 17:00</p>
+        <p>Subota: 10:00 - 15:00</p>
+        <p>Nedelja: Neradni dan</p>
+      </div>
+      <div class="form-section">
+        <h2>Pošaljite poruku</h2>
+        <p>Forma je demonstraciona i nije povezana sa servisom za prijem poruka.</p>
+        <form class="contact-form" action="kontakt.html" method="post">
+          <div class="form-field">
+            <label for="ime">Ime i prezime</label>
+            <input id="ime" name="ime" type="text" minlength="2" maxlength="80" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email adresa</label>
+            <input id="email" name="email" type="email" maxlength="120" required>
+          </div>
+          <div class="form-field">
+            <label for="predmet">Predmet poruke</label>
+            <select id="predmet" name="predmet" required>
+              <option value="" selected disabled>Izaberite temu</option>
+              <option value="vina">Pitanje o vinima</option>
+              <option value="saradnja">Saradnja</option>
+              <option value="ostalo">Ostalo</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="poruka">Poruka</label>
+            <textarea id="poruka" name="poruka" rows="5" minlength="10" maxlength="1200" required></textarea>
+          </div>
+          <button class="button" type="submit">Pošalji poruku</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><img src="logo.png" alt="Logo Vinarije Kap Nade"><span>Vinarija<br><strong>Kap Nade</strong></span></a>
+    <p>Vino, priroda i trenuci vredni pažnje.</p>
+  </footer>
+</body>
+</html>

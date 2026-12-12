@@ -1,0 +1,431 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #29231f;
+  background-color: #fbf8f2;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: #641d30;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+  color: #641d30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 48px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 34px;
+}
+
+h3 {
+  margin: 14px 0 4px;
+  font-size: 24px;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+.site-header,
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 18px 5%;
+}
+
+.site-header {
+  background-color: #fbf8f2;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #641d30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  line-height: 1.3;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.brand img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.brand strong {
+  font-size: 17px;
+  font-weight: normal;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+}
+
+.site-nav a {
+  color: #29231f;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.site-nav a:hover,
+.site-nav a.current-page {
+  color: #8a3c4f;
+  text-decoration: underline;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #b69a65;
+  outline-offset: 2px;
+}
+
+.split-section {
+  display: flex;
+  align-items: center;
+  background-color: #f5efe4;
+}
+
+.section-photo {
+  width: 50%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.section-text {
+  width: 50%;
+  padding: 45px 6%;
+}
+
+.section-text h1,
+.section-text h2 {
+  font-size: 44px;
+}
+
+.eyebrow {
+  margin-bottom: 12px;
+  color: #641d30;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.home-hero .section-photo {
+  height: 450px;
+}
+
+.home-hero .section-text h1 {
+  animation: pojavljuje-se 1s ease-out;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid #641d30;
+  color: white;
+  background-color: #641d30;
+  font-size: 13px;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  color: white;
+  background-color: #43131f;
+}
+
+.button:active {
+  background-color: #29231f;
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #641d30;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.text-link:hover {
+  color: #8a3c4f;
+}
+
+.content-section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 60px auto;
+}
+
+.section-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.wine-preview {
+  width: 100%;
+  max-width: none;
+  padding: 50px 5%;
+  background-color: #f5efe4;
+}
+
+.wine-list {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.wine-card {
+  flex: 1 1 250px;
+  max-width: 340px;
+  padding: 16px;
+  background-color: white;
+  transition: box-shadow 0.2s;
+}
+
+.wine-card:hover {
+  box-shadow: 0 4px 12px #d9cdbb;
+}
+
+.wine-card img {
+  width: 100%;
+  height: 340px;
+  object-fit: contain;
+  background-color: #f5efe4;
+}
+
+.story-photo {
+  width: 50%;
+  margin: 0;
+}
+
+.story-photo img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+}
+
+.story-photo figcaption {
+  margin-top: 8px;
+  color: #746d64;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+}
+
+.process-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.process-item {
+  flex: 1 1 200px;
+}
+
+.process-item p {
+  color: #746d64;
+}
+
+.page-title {
+  padding: 55px 5%;
+  background-color: #f5efe4;
+  text-align: center;
+}
+
+.page-title h1 {
+  margin-bottom: 10px;
+}
+
+.catalog-list .wine-card {
+  max-width: 360px;
+}
+
+.catalog-list .wine-card p {
+  color: #746d64;
+}
+
+.contact-note {
+  padding: 40px 5%;
+  background-color: #f5efe4;
+  text-align: center;
+}
+
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.contact-info,
+.form-section {
+  flex: 1 1 300px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #b9ad9c;
+  background-color: white;
+  font: inherit;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.contact-form .button {
+  align-self: flex-start;
+  cursor: pointer;
+}
+
+.site-footer {
+  flex-wrap: wrap;
+  color: white;
+  background-color: #29231f;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.footer-brand {
+  color: white;
+}
+
+@keyframes pojavljuje-se {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+  }
+
+  .site-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .split-section {
+    flex-direction: column;
+  }
+
+  .section-photo,
+  .home-hero .section-photo,
+  .section-text,
+  .story-photo {
+    width: 100%;
+  }
+
+  .section-photo,
+  .home-hero .section-photo {
+    height: 300px;
+  }
+
+  .section-text {
+    padding: 35px 6%;
+  }
+
+  .wine-list,
+  .process-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .wine-card,
+  .process-item {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .story-photo img {
+    height: 280px;
+  }
+
+}
+
+@media (max-width: 480px) {
+  h1,
+  .section-text h1 {
+    font-size: 34px;
+  }
+
+  h2,
+  .section-text h2 {
+    font-size: 28px;
+  }
+
+  .content-section {
+    width: 92%;
+    margin: 40px auto;
+  }
+
+  .wine-preview {
+    width: 100%;
+    padding: 38px 4%;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero .section-text h1 {
+    animation: none;
+  }
+}
